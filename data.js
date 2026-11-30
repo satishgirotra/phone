@@ -10,6 +10,7 @@ var contacts =[
 // TEMP CONTACTS (ADD/REMOVE FROM ICLOUD AND GSHEET WHEN FINALIZING)
 ////////////////////////////////////////
 /*IN ICLOUD*/{name: 'Mark Valavanis', telNumber: '4438785710', caption: '', textColor: 'black', display: true, privateAudio: '', publicAudio: '', },
+//{name: 'Brants Driving School', telNumber: '8773957011', caption: '', textColor: 'black', display: true, privateAudio: '', publicAudio: '', },
 
 ////////////////////////////////////////
 // 911 (NOT DISPLAYED)
