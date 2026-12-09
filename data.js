@@ -143,7 +143,6 @@ var contacts =[
 {name: 'Rema Gandhi', telNumber: '5088781498', caption: '', textColor: 'black', display: true, privateAudio: '', publicAudio: '', },
 {name: 'Risab. Shivaan Friend', telNumber: '7347316107', caption: '', textColor: 'black', display: true, privateAudio: '', publicAudio: '', },
 {name: 'Rishab Mom', telNumber: '7346528142', caption: '', textColor: 'black', display: true, privateAudio: '', publicAudio: '', },
-{name: 'Satish Kumar', telNumber: '2812076449', caption: '', textColor: 'black', display: true, privateAudio: '', publicAudio: '', },
 {name: 'Satish Kumar', telNumber: '8326930948', caption: '', textColor: 'black', display: true, privateAudio: '', publicAudio: '', },
 {name: 'Shilpa', telNumber: '2407235725', caption: '', textColor: 'black', display: true, privateAudio: '', publicAudio: '', },
 {name: 'Shivaan', telNumber: '3018064071', caption: '', textColor: 'black', display: true, privateAudio: '', publicAudio: '', },
